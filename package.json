@@ -12,9 +12,9 @@
     "package:tizen": "npm run build && node scripts/package-tizen.mjs"
   },
   "devDependencies": {
+    "happy-dom": "^21.0.4",
     "typescript": "^5.5.0",
     "vite": "^6.0.0",
-    "vitest": "^3.0.0",
-    "happy-dom": "^15.0.0"
+    "vitest": "^4.1.12"
   }
 }
